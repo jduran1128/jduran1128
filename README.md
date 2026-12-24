@@ -14,7 +14,7 @@ My long-term goal is to launch my own fund in Dallas.
 
 ### Skills
 
-Python (pandas, NumPy) · Excel (VBA, Solver) · Power BI · SQL (basic) · MATLAB · Bloomberg Terminal · WRDS/CRSP
+Python (pandas, NumPy) · Excel (VBA, Solver) · Power BI · SQL (basic) · Bloomberg Terminal · WRDS/CRSP
 
 ### Contact
 
