@@ -10,7 +10,7 @@ My long-term goal is to launch my own fund in Dallas.
 |---|---|---|
 | [Derivatives & Risk Management Projects (5)](https://github.com/jduran1128/fin4325-derivatives-projects) | Excel, VBA, Solver | Equity portfolio, EWMA/GARCH volatility and VaR, an E-mini beta overlay (28.94% vs. 21.10%), a $48.1M bond portfolio VaR, and Treasury futures hedges (99%+ offset) |
 | [NVDA Options Pricing Pipeline](https://github.com/jduran1128/nvda-options-pricing-pipeline) | Python | Implied dividends and implied volatility (Black-Scholes and binomial) across 267 NVDA option pairs, extended to Greeks and delta hedging |
-| Options Trading Book & Gamma Scalping *(coming soon)* | Python, Alpaca API | A $100K paper options book: what went wrong, how I rebuilt it, and a two-part paper |
+| [Options Volatility Book & Gamma Scalping](https://github.com/jduran1128/options-vol-book-gamma-scalping) | Python, Alpaca API | A $100K paper options book that lost 19%, a Greek-level breakdown of why, and a short-volatility redesign that made about $4,000 |
 
 ### Skills
 
@@ -19,3 +19,5 @@ Python (pandas, NumPy) · Excel (VBA, Solver) · Power BI · SQL (basic) · Bloo
 ### Contact
 
 [LinkedIn](https://www.linkedin.com/in/joshuaduran1128) · jdran1128@gmail.com
+
+
